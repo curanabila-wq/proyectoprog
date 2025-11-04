@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/dashboard.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/app/Models/Ingreso.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/app/Models/User.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/app/Http/Controllers/IngresoController.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/Ingresos/create.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/routes/web.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/app/Http/Controllers/DashboardController.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/layouts/guest.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/layouts/app.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/gastos/create.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/catgastos/index.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/Usuario/login.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/Usuario/create.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/app/Models/Gasto.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/gastos/index.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/gastos/edit.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/app/Http/Controllers/GastoController.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/app/Http/Controllers/UsuarioController.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/welcome.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/Ingresos/index.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/Ingresos/edit.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/app/Models/FormaDePago.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/app/Http/Controllers/FormaDePagoController.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/resources/views/formasdepago/index.blade.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/database/seeders/FormaDePagoSeeder.php</file>
+            <file>file:/C:/xampp/htdocs/proyectoprog/database/seeders/DatabaseSeeder.php</file>
+        </group>
+    </open-files>
+</project-private>
